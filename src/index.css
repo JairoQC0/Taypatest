@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tipografía formal (universal) */
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  @apply bg-white text-taypaBrown antialiased;
+}
